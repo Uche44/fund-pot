@@ -10,7 +10,7 @@ function withValidProperties(
     }),
   );
 }
-
+// the f is going on
 export async function GET() {
   const URL = process.env.NEXT_PUBLIC_URL;
 
